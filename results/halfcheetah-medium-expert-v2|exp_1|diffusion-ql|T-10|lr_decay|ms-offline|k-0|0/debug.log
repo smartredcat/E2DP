@@ -1,0 +1,880 @@
+25-04-21.21:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ----------
+25-04-21.21:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  50
+25-04-21.21:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss          0.0414695
+25-04-21.21:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss         -0.964649
+25-04-21.21:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss      -0.92318
+25-04-21.21:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     49.2411
+25-04-21.21:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ----------
+25-04-21.21:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.21:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    3572.59
+25-04-21.21:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.310327
+25-04-21.21:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.21:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.21:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  100
+25-04-21.21:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0299778
+25-04-21.21:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.954539
+25-04-21.21:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.924561
+25-04-21.21:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      56.8384
+25-04-21.21:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.21:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.21:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    8493.47
+25-04-21.21:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.706687
+25-04-21.21:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.22:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  150
+25-04-21.22:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0286184
+25-04-21.22:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.962853
+25-04-21.22:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.934234
+25-04-21.22:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      53.4942
+25-04-21.22:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.22:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    9417.97
+25-04-21.22:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.781152
+25-04-21.22:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.22:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  200
+25-04-21.22:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0279327
+25-04-21.22:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.964695
+25-04-21.22:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.936763
+25-04-21.22:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      56.2447
+25-04-21.22:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.22:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11353.1
+25-04-21.22:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.937023
+25-04-21.22:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.22:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  250
+25-04-21.22:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0275059
+25-04-21.22:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.962602
+25-04-21.22:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.935096
+25-04-21.22:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      60.9608
+25-04-21.22:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.22:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11691.2
+25-04-21.22:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.964253
+25-04-21.22:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.22:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  300
+25-04-21.22:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0272342
+25-04-21.22:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.960762
+25-04-21.22:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.933527
+25-04-21.22:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      62.948
+25-04-21.22:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.22:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11081.5
+25-04-21.22:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.915141
+25-04-21.22:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.22:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  350
+25-04-21.22:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0269915
+25-04-21.22:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.961226
+25-04-21.22:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.934234
+25-04-21.22:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      62.8084
+25-04-21.22:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.22:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.22:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11620.5
+25-04-21.22:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.958556
+25-04-21.22:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  400
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0268414
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.961875
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.935033
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      64.3456
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11472.4
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.946631
+25-04-21.23:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  450
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0266893
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.962552
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.935863
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      66.886
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11732.4
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.967572
+25-04-21.23:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ----------
+25-04-21.23:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  50
+25-04-21.23:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss          0.0414695
+25-04-21.23:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss         -0.964649
+25-04-21.23:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss      -0.92318
+25-04-21.23:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     49.2411
+25-04-21.23:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ----------
+25-04-21.23:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.23:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    3572.59
+25-04-21.23:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.310327
+25-04-21.23:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.23:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  500
+25-04-21.23:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0265919
+25-04-21.23:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.966025
+25-04-21.23:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.939434
+25-04-21.23:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      63.227
+25-04-21.23:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11563.6
+25-04-21.23:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.953974
+25-04-21.23:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  100
+25-04-21.23:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0299778
+25-04-21.23:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.954539
+25-04-21.23:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.924561
+25-04-21.23:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      56.8384
+25-04-21.23:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.23:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    8493.47
+25-04-21.23:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.706687
+25-04-21.23:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.23:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  550
+25-04-21.23:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0264413
+25-04-21.23:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.97318
+25-04-21.23:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.946738
+25-04-21.23:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      46.4102
+25-04-21.23:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11650.3
+25-04-21.23:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.960957
+25-04-21.23:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  150
+25-04-21.23:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0286184
+25-04-21.23:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.962853
+25-04-21.23:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.934234
+25-04-21.23:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      53.4942
+25-04-21.23:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:47|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.23:47|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    9417.97
+25-04-21.23:47|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.781152
+25-04-21.23:47|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-21.23:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  600
+25-04-21.23:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0263799
+25-04-21.23:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.976702
+25-04-21.23:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.950322
+25-04-21.23:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      42.6841
+25-04-21.23:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11671.8
+25-04-21.23:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.962694
+25-04-21.23:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  200
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0279327
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.964695
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.936763
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      56.2447
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11353.1
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.937023
+25-04-21.23:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  650
+25-04-22.00:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0262906
+25-04-22.00:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.978253
+25-04-22.00:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.951963
+25-04-22.00:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      41.0494
+25-04-22.00:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11718.1
+25-04-22.00:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.966417
+25-04-22.00:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  250
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0275059
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.962602
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.935096
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      60.9608
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11691.2
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.964253
+25-04-22.00:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  700
+25-04-22.00:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0262354
+25-04-22.00:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.978972
+25-04-22.00:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.952737
+25-04-22.00:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      39.537
+25-04-22.00:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11727.4
+25-04-22.00:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.967167
+25-04-22.00:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  300
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0272342
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.960762
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.933527
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      62.948
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11081.5
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.915141
+25-04-22.00:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  750
+25-04-22.00:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0261609
+25-04-22.00:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.979214
+25-04-22.00:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.953053
+25-04-22.00:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      37.9647
+25-04-22.00:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11582.6
+25-04-22.00:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.955508
+25-04-22.00:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  350
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0269915
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.961226
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.934234
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      62.8084
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11620.5
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.958556
+25-04-22.00:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  800
+25-04-22.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0260996
+25-04-22.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.97915
+25-04-22.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.95305
+25-04-22.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      37.2704
+25-04-22.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11743.8
+25-04-22.00:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.968489
+25-04-22.00:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  400
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0268414
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.961875
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.935033
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      64.3456
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11472.4
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.946631
+25-04-22.00:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  850
+25-04-22.00:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0260392
+25-04-22.00:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.979669
+25-04-22.00:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.95363
+25-04-22.00:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      36.2501
+25-04-22.00:53|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11752.4
+25-04-22.00:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.969181
+25-04-22.00:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  450
+25-04-22.00:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0266893
+25-04-22.00:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.962552
+25-04-22.00:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.935863
+25-04-22.00:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      66.886
+25-04-22.00:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.00:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.00:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11732.4
+25-04-22.00:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.967572
+25-04-22.00:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  900
+25-04-22.01:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0260022
+25-04-22.01:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.979946
+25-04-22.01:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.953944
+25-04-22.01:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      35.7161
+25-04-22.01:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11785
+25-04-22.01:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.971808
+25-04-22.01:06|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  500
+25-04-22.01:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0265919
+25-04-22.01:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.966025
+25-04-22.01:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.939434
+25-04-22.01:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      63.227
+25-04-22.01:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11563.6
+25-04-22.01:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.953974
+25-04-22.01:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  950
+25-04-22.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0259509
+25-04-22.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.979838
+25-04-22.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.953887
+25-04-22.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      34.773
+25-04-22.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-22.01:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11712.1
+25-04-22.01:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.96594
+25-04-22.01:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-22.01:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  550
+25-04-22.01:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0264413
+25-04-22.01:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.97318
+25-04-22.01:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.946738
+25-04-22.01:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      46.4102
+25-04-22.01:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11650.3
+25-04-22.01:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.960957
+25-04-22.01:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-22.01:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  1000
+25-04-22.01:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0259145
+25-04-22.01:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.979653
+25-04-22.01:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.953739
+25-04-22.01:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss       34.1796
+25-04-22.01:29|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-22.01:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11804.2
+25-04-22.01:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.973359
+25-04-22.01:30|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  600
+25-04-22.01:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0263799
+25-04-22.01:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.976702
+25-04-22.01:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.950322
+25-04-22.01:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      42.6841
+25-04-22.01:33|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11671.8
+25-04-22.01:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.962694
+25-04-22.01:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  650
+25-04-22.01:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0262906
+25-04-22.01:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.978253
+25-04-22.01:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.951963
+25-04-22.01:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      41.0494
+25-04-22.01:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11718.1
+25-04-22.01:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.966417
+25-04-22.01:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  700
+25-04-22.01:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0262354
+25-04-22.01:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.978972
+25-04-22.01:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.952737
+25-04-22.01:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      39.537
+25-04-22.01:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.01:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.01:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11727.4
+25-04-22.01:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.967167
+25-04-22.01:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  750
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0261609
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.979214
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.953053
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      37.9647
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11582.6
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.955508
+25-04-22.02:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  800
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0260996
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.97915
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.95305
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      37.2704
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11743.8
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.968489
+25-04-22.02:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  850
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0260392
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.979669
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.95363
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      36.2501
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11752.4
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.969181
+25-04-22.02:34|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  900
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0260022
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.979946
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.953944
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      35.7161
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11785
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.971808
+25-04-22.02:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  950
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.0259509
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.979838
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.953887
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss      34.773
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -----------
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11712.1
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.96594
+25-04-22.02:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-22.03:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-22.03:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  1000
+25-04-22.03:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0259145
+25-04-22.03:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.979653
+25-04-22.03:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.953739
+25-04-22.03:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss       34.1796
+25-04-22.03:10|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-22.03:11|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-22.03:11|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11804.2
+25-04-22.03:11|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.973359
+25-04-22.03:11|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.00:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ----------
+25-04-25.00:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   50
+25-04-25.00:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss           0.041603
+25-04-25.00:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss          -0.954229
+25-04-25.00:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss       -0.912626
+25-04-25.00:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     277.775
+25-04-25.00:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ----------
+25-04-25.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    2105.73
+25-04-25.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.192177
+25-04-25.00:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.00:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.00:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   100
+25-04-25.00:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0303954
+25-04-25.00:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.917122
+25-04-25.00:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.886726
+25-04-25.00:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     1080.58
+25-04-25.00:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.01:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.01:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    6338.49
+25-04-25.01:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.533111
+25-04-25.01:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   150
+25-04-25.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0289283
+25-04-25.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.915767
+25-04-25.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.886839
+25-04-25.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     1232.78
+25-04-25.01:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.01:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.01:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    7743.33
+25-04-25.01:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.646266
+25-04-25.01:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.01:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.01:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   200
+25-04-25.01:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0281851
+25-04-25.01:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.893013
+25-04-25.01:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.864828
+25-04-25.01:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     4292.1
+25-04-25.01:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.01:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.01:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    9737.77
+25-04-25.01:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward     0.806912
+25-04-25.01:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.01:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.01:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    250
+25-04-25.01:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.027783
+25-04-25.01:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.870213
+25-04-25.01:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.84243
+25-04-25.01:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     10423.4
+25-04-25.01:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.01:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.01:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11427.2
+25-04-25.01:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.942988
+25-04-25.01:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.02:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.02:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    300
+25-04-25.02:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0274651
+25-04-25.02:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.860313
+25-04-25.02:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.832848
+25-04-25.02:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     13594.3
+25-04-25.02:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.02:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.02:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    10963.7
+25-04-25.02:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.905657
+25-04-25.02:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.02:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.02:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   350
+25-04-25.02:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0272032
+25-04-25.02:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.864969
+25-04-25.02:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.837766
+25-04-25.02:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     9570.45
+25-04-25.02:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.02:32|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.02:32|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    10639.3
+25-04-25.02:32|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.879523
+25-04-25.02:32|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.02:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.02:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   400
+25-04-25.02:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0270334
+25-04-25.02:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.86334
+25-04-25.02:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.836307
+25-04-25.02:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     9896.52
+25-04-25.02:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.02:50|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.02:50|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11300.5
+25-04-25.02:50|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.932787
+25-04-25.02:50|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.03:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.03:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    450
+25-04-25.03:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0268971
+25-04-25.03:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.840803
+25-04-25.03:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.813906
+25-04-25.03:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     19836.8
+25-04-25.03:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.03:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.03:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11566.6
+25-04-25.03:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.954216
+25-04-25.03:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.03:26|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.03:26|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    500
+25-04-25.03:26|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0267851
+25-04-25.03:26|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.828475
+25-04-25.03:26|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.80169
+25-04-25.03:26|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     24202.8
+25-04-25.03:26|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.03:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.03:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11555.2
+25-04-25.03:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.953297
+25-04-25.03:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.03:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.03:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    550
+25-04-25.03:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0266342
+25-04-25.03:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.82086
+25-04-25.03:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.794226
+25-04-25.03:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     32011.9
+25-04-25.03:45|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.03:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.03:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11569.4
+25-04-25.03:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.954441
+25-04-25.03:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.04:03|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.04:03|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    600
+25-04-25.04:03|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0265498
+25-04-25.04:03|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.815521
+25-04-25.04:03|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.788971
+25-04-25.04:03|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     30846.5
+25-04-25.04:03|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.04:04|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.04:04|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11673.9
+25-04-25.04:04|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.962858
+25-04-25.04:04|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.04:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.04:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    650
+25-04-25.04:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0264333
+25-04-25.04:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.806238
+25-04-25.04:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.779805
+25-04-25.04:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     38112.4
+25-04-25.04:22|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.04:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.04:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11592.4
+25-04-25.04:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.956295
+25-04-25.04:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.04:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.04:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    700
+25-04-25.04:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0263582
+25-04-25.04:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.800741
+25-04-25.04:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.774382
+25-04-25.04:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     45202.4
+25-04-25.04:40|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.04:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.04:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11477
+25-04-25.04:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.946999
+25-04-25.04:41|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.04:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.04:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    750
+25-04-25.04:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0263108
+25-04-25.04:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.807944
+25-04-25.04:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.781634
+25-04-25.04:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     42078.9
+25-04-25.04:59|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.05:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.05:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11357
+25-04-25.05:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.937334
+25-04-25.05:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.05:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.05:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    800
+25-04-25.05:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0262602
+25-04-25.05:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.787695
+25-04-25.05:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.761435
+25-04-25.05:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     53509.9
+25-04-25.05:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.05:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.05:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11691.4
+25-04-25.05:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.964271
+25-04-25.05:18|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.05:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.05:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    850
+25-04-25.05:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0262123
+25-04-25.05:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.776254
+25-04-25.05:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.750042
+25-04-25.05:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     65659.8
+25-04-25.05:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.05:37|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.05:37|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11740.3
+25-04-25.05:37|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.968208
+25-04-25.05:37|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.05:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.05:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    900
+25-04-25.05:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0261935
+25-04-25.05:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.771636
+25-04-25.05:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.745443
+25-04-25.05:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     67775.1
+25-04-25.05:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.05:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.05:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11542.6
+25-04-25.05:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.952285
+25-04-25.05:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.06:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.06:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    950
+25-04-25.06:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0262078
+25-04-25.06:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.801383
+25-04-25.06:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.775175
+25-04-25.06:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     33274.1
+25-04-25.06:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.06:14|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.06:14|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11522.1
+25-04-25.06:14|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.950632
+25-04-25.06:14|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.06:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.06:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1000
+25-04-25.06:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0261827
+25-04-25.06:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.790661
+25-04-25.06:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.764478
+25-04-25.06:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     38683
+25-04-25.06:31|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.06:32|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.06:32|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11569.6
+25-04-25.06:32|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.954463
+25-04-25.06:32|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.06:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.06:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1050
+25-04-25.06:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0261469
+25-04-25.06:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.777606
+25-04-25.06:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.751459
+25-04-25.06:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     64489
+25-04-25.06:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.06:50|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.06:50|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11635.7
+25-04-25.06:50|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.959786
+25-04-25.06:50|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.07:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  --------------
+25-04-25.07:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    1100
+25-04-25.07:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss              0.0260952
+25-04-25.07:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss             -0.756755
+25-04-25.07:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss          -0.73066
+25-04-25.07:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     104726
+25-04-25.07:08|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  --------------
+25-04-25.07:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.07:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11781.5
+25-04-25.07:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.971523
+25-04-25.07:09|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.07:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.07:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs    1150
+25-04-25.07:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss              0.026153
+25-04-25.07:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss             -0.754957
+25-04-25.07:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss          -0.728804
+25-04-25.07:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     131966
+25-04-25.07:27|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.07:28|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ---------
+25-04-25.07:28|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11700.5
+25-04-25.07:28|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.965
+25-04-25.07:28|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ---------
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1200
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0262048
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.811616
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.785411
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     39168.1
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11683.5
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.963635
+25-04-25.07:46|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1250
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0260983
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.787619
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.761521
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     63639.8
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11508.9
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.949573
+25-04-25.08:05|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.08:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.08:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1300
+25-04-25.08:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0261145
+25-04-25.08:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.771088
+25-04-25.08:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.744973
+25-04-25.08:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     84992.6
+25-04-25.08:23|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.08:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.08:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11324.8
+25-04-25.08:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.934739
+25-04-25.08:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.08:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.08:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1350
+25-04-25.08:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.026047
+25-04-25.08:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.776584
+25-04-25.08:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.750537
+25-04-25.08:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     80021.1
+25-04-25.08:42|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.08:43|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.08:43|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11691.4
+25-04-25.08:43|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.964268
+25-04-25.08:43|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.09:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.09:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1400
+25-04-25.09:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0260501
+25-04-25.09:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.805184
+25-04-25.09:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.779134
+25-04-25.09:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     41600.9
+25-04-25.09:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.09:02|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.09:02|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11417.5
+25-04-25.09:02|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.942206
+25-04-25.09:02|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.09:20|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.09:20|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1450
+25-04-25.09:20|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0259927
+25-04-25.09:20|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.801739
+25-04-25.09:20|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.775746
+25-04-25.09:20|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     38714.9
+25-04-25.09:20|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.09:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.09:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11455.7
+25-04-25.09:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.945288
+25-04-25.09:21|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1500
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0259796
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.770801
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.744821
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     74009.1
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11510.3
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.949685
+25-04-25.09:39|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.09:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.09:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1550
+25-04-25.09:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0259876
+25-04-25.09:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.817282
+25-04-25.09:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.791295
+25-04-25.09:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     30139.5
+25-04-25.09:57|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.09:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.09:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11599
+25-04-25.09:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.956824
+25-04-25.09:58|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.10:16|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.10:16|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1600
+25-04-25.10:16|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0259634
+25-04-25.10:16|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.828353
+25-04-25.10:16|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.802389
+25-04-25.10:16|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     21339.8
+25-04-25.10:16|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.10:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.10:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11581.2
+25-04-25.10:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.955393
+25-04-25.10:17|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.10:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.10:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1650
+25-04-25.10:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0259252
+25-04-25.10:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.829875
+25-04-25.10:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.80395
+25-04-25.10:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     18122.3
+25-04-25.10:35|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.10:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.10:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11342.1
+25-04-25.10:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.936132
+25-04-25.10:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.10:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.10:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1700
+25-04-25.10:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0259368
+25-04-25.10:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.853132
+25-04-25.10:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.827196
+25-04-25.10:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     11202.8
+25-04-25.10:54|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.10:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.10:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11502.3
+25-04-25.10:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.949037
+25-04-25.10:55|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.11:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.11:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1750
+25-04-25.11:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0258711
+25-04-25.11:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.831335
+25-04-25.11:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.805464
+25-04-25.11:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     16148.7
+25-04-25.11:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.11:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.11:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11735.2
+25-04-25.11:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.967801
+25-04-25.11:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.11:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.11:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1800
+25-04-25.11:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0258105
+25-04-25.11:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.789305
+25-04-25.11:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.763495
+25-04-25.11:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     50343.8
+25-04-25.11:24|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.11:25|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.11:25|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11512.1
+25-04-25.11:25|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.949827
+25-04-25.11:25|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.11:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.11:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs   1850
+25-04-25.11:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss             0.0258851
+25-04-25.11:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss            -0.829153
+25-04-25.11:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss         -0.803268
+25-04-25.11:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     24645.7
+25-04-25.11:36|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  -------------
+25-04-25.11:37|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.11:37|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11573.7
+25-04-25.11:37|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.95479
+25-04-25.11:37|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  -----------
+25-04-25.11:48|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.11:48|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  1900
+25-04-25.11:48|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0258485
+25-04-25.11:48|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.885381
+25-04-25.11:48|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.859533
+25-04-25.11:48|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     4787.31
+25-04-25.11:48|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.11:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.11:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11207.8
+25-04-25.11:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.925315
+25-04-25.11:49|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.12:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.12:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  1950
+25-04-25.12:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0258214
+25-04-25.12:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.874357
+25-04-25.12:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.848536
+25-04-25.12:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     5077.09
+25-04-25.12:00|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.12:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.12:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11453.5
+25-04-25.12:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.945107
+25-04-25.12:01|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.12:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.12:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Trained Epochs  2000
+25-04-25.12:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] BC Loss            0.0257618
+25-04-25.12:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] QL Loss           -0.869397
+25-04-25.12:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Actor Loss        -0.843635
+25-04-25.12:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Critic Loss     5026.41
+25-04-25.12:12|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] --------------  ------------
+25-04-25.12:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------
+25-04-25.12:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic Reward    11720.6
+25-04-25.12:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] Average Episodic N-Reward      0.966621
+25-04-25.12:13|[halfcheetah-medium-expert-v2|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-0|0] -------------------------  ------------

@@ -1,0 +1,220 @@
+25-05-02.14:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ----------
+25-05-02.14:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  50
+25-05-02.14:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss          0.0220954
+25-05-02.14:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss         -0.907738
+25-05-02.14:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss       0.0175567
+25-05-02.14:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss      5.68598
+25-05-02.14:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ----------
+25-05-02.14:25|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.14:25|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    0.07
+25-05-02.14:25|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.0175
+25-05-02.14:25|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.14:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.14:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  100
+25-05-02.14:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.0122568
+25-05-02.14:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.771868
+25-05-02.14:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00839745
+25-05-02.14:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       8.02841
+25-05-02.14:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.14:35|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  -----
+25-05-02.14:35|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.14
+25-05-02.14:35|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.535
+25-05-02.14:35|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  -----
+25-05-02.14:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.14:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  150
+25-05-02.14:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.0105151
+25-05-02.14:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.649914
+25-05-02.14:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00726549
+25-05-02.14:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss      15.7405
+25-05-02.14:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.14:44|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ---
+25-05-02.14:44|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2
+25-05-02.14:44|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.5
+25-05-02.14:44|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ---
+25-05-02.14:51|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.14:51|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  200
+25-05-02.14:51|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00954038
+25-05-02.14:51|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.535403
+25-05-02.14:51|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00686337
+25-05-02.14:51|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss      10.5358
+25-05-02.14:51|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.14:54|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  -----
+25-05-02.14:54|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    1.78
+25-05-02.14:54|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.445
+25-05-02.14:54|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  -----
+25-05-02.15:01|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:01|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  250
+25-05-02.15:01|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00889507
+25-05-02.15:01|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.668037
+25-05-02.15:01|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00555488
+25-05-02.15:01|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       8.82507
+25-05-02.15:01|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:03|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.15:03|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    1.89
+25-05-02.15:03|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.4725
+25-05-02.15:03|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.15:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  300
+25-05-02.15:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00841083
+25-05-02.15:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.697514
+25-05-02.15:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00492326
+25-05-02.15:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       7.18848
+25-05-02.15:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:13|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.15:13|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.09
+25-05-02.15:13|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.5225
+25-05-02.15:13|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.15:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  350
+25-05-02.15:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00803026
+25-05-02.15:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.706069
+25-05-02.15:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00449992
+25-05-02.15:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       6.89175
+25-05-02.15:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.15:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.87
+25-05-02.15:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.7175
+25-05-02.15:23|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.15:30|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:30|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  400
+25-05-02.15:30|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00771985
+25-05-02.15:30|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.738687
+25-05-02.15:30|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00402642
+25-05-02.15:30|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       6.14373
+25-05-02.15:30|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ----
+25-05-02.15:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.44
+25-05-02.15:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.61
+25-05-02.15:32|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ----
+25-05-02.15:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  450
+25-05-02.15:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00745049
+25-05-02.15:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.756975
+25-05-02.15:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00366561
+25-05-02.15:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       5.72313
+25-05-02.15:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.15:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.61
+25-05-02.15:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.6525
+25-05-02.15:42|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.15:49|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:49|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  500
+25-05-02.15:49|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00722673
+25-05-02.15:49|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.770115
+25-05-02.15:49|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00337616
+25-05-02.15:49|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       5.1962
+25-05-02.15:49|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:52|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ----
+25-05-02.15:52|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.36
+25-05-02.15:52|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.59
+25-05-02.15:52|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ----
+25-05-02.15:59|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.15:59|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  550
+25-05-02.15:59|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00703083
+25-05-02.15:59|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.783917
+25-05-02.15:59|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00311125
+25-05-02.15:59|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.80693
+25-05-02.15:59|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:02|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ----
+25-05-02.16:02|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.64
+25-05-02.16:02|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.66
+25-05-02.16:02|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ----
+25-05-02.16:09|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:09|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  600
+25-05-02.16:09|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00686705
+25-05-02.16:09|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.79187
+25-05-02.16:09|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.0029077
+25-05-02.16:09|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.56055
+25-05-02.16:09|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:11|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.16:11|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.15
+25-05-02.16:11|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.5375
+25-05-02.16:11|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.16:18|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:18|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  650
+25-05-02.16:18|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00672122
+25-05-02.16:18|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.788655
+25-05-02.16:18|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00277794
+25-05-02.16:18|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.45372
+25-05-02.16:18|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:21|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  -----
+25-05-02.16:21|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.26
+25-05-02.16:21|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.565
+25-05-02.16:21|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  -----
+25-05-02.16:28|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:28|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  700
+25-05-02.16:28|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00658688
+25-05-02.16:28|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.775478
+25-05-02.16:28|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00270948
+25-05-02.16:28|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.45434
+25-05-02.16:28|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:31|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.16:31|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.35
+25-05-02.16:31|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.5875
+25-05-02.16:31|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.16:38|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:38|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  750
+25-05-02.16:38|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00646707
+25-05-02.16:38|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.765544
+25-05-02.16:38|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00263935
+25-05-02.16:38|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.53795
+25-05-02.16:38|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.16:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.17
+25-05-02.16:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.5425
+25-05-02.16:40|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.16:48|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:48|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  800
+25-05-02.16:48|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00636557
+25-05-02.16:48|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.7533
+25-05-02.16:48|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00259907
+25-05-02.16:48|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.61658
+25-05-02.16:48|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:50|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.16:50|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.39
+25-05-02.16:50|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.5975
+25-05-02.16:50|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.16:58|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.16:58|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  850
+25-05-02.16:58|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00626534
+25-05-02.16:58|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.73957
+25-05-02.16:58|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00256749
+25-05-02.16:58|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.64166
+25-05-02.16:58|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.17:00|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  -----
+25-05-02.17:00|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.46
+25-05-02.17:00|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.615
+25-05-02.17:00|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  -----
+25-05-02.17:07|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.17:07|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  900
+25-05-02.17:07|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00617459
+25-05-02.17:07|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.718337
+25-05-02.17:07|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.0025829
+25-05-02.17:07|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.75993
+25-05-02.17:07|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.17:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.17:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.53
+25-05-02.17:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.6325
+25-05-02.17:10|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.17:17|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.17:17|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  950
+25-05-02.17:17|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss           0.00609753
+25-05-02.17:17|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss          -0.684773
+25-05-02.17:17|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss        0.00267366
+25-05-02.17:17|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss       4.93191
+25-05-02.17:17|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  ------------
+25-05-02.17:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ----
+25-05-02.17:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.36
+25-05-02.17:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.59
+25-05-02.17:20|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ----
+25-05-02.17:27|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  -------------
+25-05-02.17:27|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Trained Epochs  1000
+25-05-02.17:27|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] BC Loss            0.0060232
+25-05-02.17:27|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] QL Loss           -0.656965
+25-05-02.17:27|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Actor Loss         0.00273837
+25-05-02.17:27|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Critic Loss        5.17023
+25-05-02.17:27|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] --------------  -------------
+25-05-02.17:29|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------
+25-05-02.17:29|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic Reward    2.55
+25-05-02.17:29|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] Average Episodic N-Reward  0.6375
+25-05-02.17:29|[kitchen-partial-v0|exp_1|diffusion-ql|T-10|lr_decay|ms-offline|k-2|1] -------------------------  ------

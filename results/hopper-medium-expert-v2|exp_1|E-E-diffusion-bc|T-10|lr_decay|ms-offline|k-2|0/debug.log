@@ -1,0 +1,220 @@
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  50
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss          0.0806039
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss          0
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss       0
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss      0
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1497.16
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.466247
+25-06-30.13:07|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  100
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.054147
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1732.77
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.538639
+25-06-30.13:13|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  150
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0507361
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1598.2
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.497293
+25-06-30.13:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  200
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0492635
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  ----------
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    969.45
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward    0.304102
+25-06-30.13:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  ----------
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  250
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0483673
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  ----------
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1641.74
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.51067
+25-06-30.13:27|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  ----------
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  300
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0477385
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1698.63
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.528149
+25-06-30.13:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:32|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:32|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  350
+25-06-30.13:32|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0473056
+25-06-30.13:32|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:32|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:32|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:32|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:33|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:33|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1665.45
+25-06-30.13:33|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.517954
+25-06-30.13:33|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  400
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.04691
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1658.87
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.515934
+25-06-30.13:38|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  450
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0466507
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  ----------
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1658.14
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.51571
+25-06-30.13:44|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  ----------
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  500
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0464249
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1520.65
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.473464
+25-06-30.13:50|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  550
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0462197
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1481.98
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.461582
+25-06-30.13:53|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  600
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0460238
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  ----------
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1807.72
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.56167
+25-06-30.13:56|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  ----------
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  650
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0458709
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1681.56
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.522906
+25-06-30.13:59|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  700
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0457675
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1674.58
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.520761
+25-06-30.14:03|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:09|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:09|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  750
+25-06-30.14:09|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0456282
+25-06-30.14:09|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.14:09|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.14:09|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.14:09|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:10|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:10|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    2126.15
+25-06-30.14:10|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.659509
+25-06-30.14:10|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  800
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0455429
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1614.56
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.502319
+25-06-30.14:16|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  850
+25-06-30.14:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0453941
+25-06-30.14:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.14:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.14:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.14:19|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:20|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:20|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1597.35
+25-06-30.14:20|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.497031
+25-06-30.14:20|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  900
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0453788
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1693.99
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.526723
+25-06-30.14:22|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  950
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss           0.0453076
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss           0
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss        0
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss       0
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    1596.85
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.496877
+25-06-30.14:25|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  ------------
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Trained Epochs  1000
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] BC Loss            0.0451931
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] QL Loss            0
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Actor Loss         0
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Critic Loss        0
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] --------------  ------------
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic Reward    2367.18
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward     0.733569
+25-06-30.14:30|[hopper-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-2|0] -------------------------  -----------

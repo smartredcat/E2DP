@@ -1,0 +1,1 @@
+{"model selection": "offline", "epoch": 1900.0, "best normalized score avg": 0.6007796762446695, "best normalized score std": 0.15473317408022133, "best raw score avg": 1935.0085907127682, "best raw score std": 503.59030302623216}

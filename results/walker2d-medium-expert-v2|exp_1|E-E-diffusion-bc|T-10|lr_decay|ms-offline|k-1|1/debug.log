@@ -1,0 +1,220 @@
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  ----------
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  50
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss          0.0405027
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss          0
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss       0
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss      0
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  ----------
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    3047.05
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.663394
+25-07-05.12:33|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  100
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0305172
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    3972.37
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.864959
+25-07-05.12:35|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:37|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:37|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  150
+25-07-05.12:37|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0292529
+25-07-05.12:37|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:37|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:37|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:37|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:38|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.12:38|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4828.29
+25-07-05.12:38|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     1.05141
+25-07-05.12:38|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  200
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0286123
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    3984.94
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.867697
+25-07-05.12:40|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  ----------
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  250
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.028212
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  ----------
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4055.46
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.883058
+25-07-05.12:42|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  300
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0279547
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4519.21
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.984078
+25-07-05.12:45|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  350
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0277449
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4701.17
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     1.02372
+25-07-05.12:47|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.12:49|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:49|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  400
+25-07-05.12:49|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0275839
+25-07-05.12:49|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:49|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:49|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:49|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:50|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:50|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    3846.89
+25-07-05.12:50|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.837624
+25-07-05.12:50|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  450
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0274239
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    3492.37
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.760398
+25-07-05.12:52|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  500
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0273152
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4851.87
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     1.05654
+25-07-05.12:54|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  550
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0272449
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    3459.04
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.753139
+25-07-05.12:57|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  600
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0271423
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4661.29
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     1.01503
+25-07-05.12:59|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.13:01|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:01|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  650
+25-07-05.13:01|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0270761
+25-07-05.13:01|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.13:01|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.13:01|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.13:01|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:02|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.13:02|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4856.54
+25-07-05.13:02|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     1.05756
+25-07-05.13:02|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  700
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0269975
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    3529.85
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.768562
+25-07-05.13:04|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  750
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0269412
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    2571.05
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.559704
+25-07-05.13:06|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  800
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0269012
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    3838.09
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.835709
+25-07-05.13:09|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  850
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0268586
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4415.06
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.96139
+25-07-05.13:11|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.13:13|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  --------
+25-07-05.13:13|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  900
+25-07-05.13:13|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0268
+25-07-05.13:13|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.13:13|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.13:13|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.13:13|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  --------
+25-07-05.13:14|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:14|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4444.35
+25-07-05.13:14|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.967772
+25-07-05.13:14|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  950
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss           0.0267635
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss           0
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss        0
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss       0
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4185.64
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     0.911417
+25-07-05.13:16|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  -----------
+25-07-05.13:18|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:18|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Trained Epochs  1000
+25-07-05.13:18|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] BC Loss            0.026718
+25-07-05.13:18|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] QL Loss            0
+25-07-05.13:18|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Actor Loss         0
+25-07-05.13:18|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Critic Loss        0
+25-07-05.13:18|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] --------------  -----------
+25-07-05.13:19|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------
+25-07-05.13:19|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic Reward    4662.01
+25-07-05.13:19|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] Average Episodic N-Reward     1.01518
+25-07-05.13:19|[walker2d-medium-expert-v2|exp_1|E-E-diffusion-bc|T-10|lr_decay|ms-offline|k-1|1] -------------------------  ----------

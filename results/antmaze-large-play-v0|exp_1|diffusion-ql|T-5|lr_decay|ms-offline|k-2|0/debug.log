@@ -1,0 +1,447 @@
+24-12-14.14:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+24-12-14.14:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  50
+24-12-14.14:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss          0.381197
+24-12-14.14:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss          1.06442
+24-12-14.14:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss       5.1711
+24-12-14.14:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss      2.95229
+24-12-14.14:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+24-12-14.14:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.14:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-14.14:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-14.14:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.14:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.14:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  100
+24-12-14.14:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.307889
+24-12-14.14:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.12802
+24-12-14.14:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.38399
+24-12-14.14:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       4.52073
+24-12-14.14:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.14:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.14:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-14.14:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-14.14:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.14:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.14:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  150
+24-12-14.14:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.294156
+24-12-14.14:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.10724
+24-12-14.14:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.27674
+24-12-14.14:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       4.33062
+24-12-14.14:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.14:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.14:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-14.14:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-14.14:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.15:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.15:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  200
+24-12-14.15:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.286613
+24-12-14.15:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.10332
+24-12-14.15:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.25156
+24-12-14.15:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       4.27337
+24-12-14.15:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.15:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.15:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-14.15:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-14.15:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.15:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.15:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  250
+24-12-14.15:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.281798
+24-12-14.15:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.10755
+24-12-14.15:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.26578
+24-12-14.15:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       4.43913
+24-12-14.15:22|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.15:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.15:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-14.15:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-14.15:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.15:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.15:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  300
+24-12-14.15:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.278469
+24-12-14.15:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.09971
+24-12-14.15:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.22715
+24-12-14.15:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       4.35353
+24-12-14.15:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.15:49|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.15:49|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-14.15:49|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-14.15:49|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.16:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.16:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  350
+24-12-14.16:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.275707
+24-12-14.16:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.09946
+24-12-14.16:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.22326
+24-12-14.16:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       4.48316
+24-12-14.16:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.16:09|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.16:09|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-14.16:09|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-14.16:09|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-14.16:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-14.16:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  400
+24-12-14.16:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.273665
+24-12-14.16:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.09636
+24-12-14.16:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.2073
+24-12-14.16:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       4.36836
+24-12-14.16:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-21.13:20|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+24-12-21.13:20|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  50
+24-12-21.13:20|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss          0.378349
+24-12-21.13:20|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss          1.03915
+24-12-21.13:20|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss       5.05452
+24-12-21.13:20|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss      3.93623
+24-12-21.13:20|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+24-12-21.13:33|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.13:33|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-21.13:33|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-21.13:33|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.13:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-21.13:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  100
+24-12-21.13:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.306326
+24-12-21.13:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.03705
+24-12-21.13:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.97303
+24-12-21.13:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.55038
+24-12-21.13:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-21.14:10|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.14:10|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-21.14:10|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-21.14:10|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.14:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+24-12-21.14:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  150
+24-12-21.14:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.29256
+24-12-21.14:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.0412
+24-12-21.14:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.97796
+24-12-21.14:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.98314
+24-12-21.14:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+24-12-21.14:51|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.14:51|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-21.14:51|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-21.14:51|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.15:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-21.15:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  200
+24-12-21.15:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.285109
+24-12-21.15:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.04946
+24-12-21.15:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.00767
+24-12-21.15:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.97352
+24-12-21.15:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-21.15:32|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.15:32|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-21.15:32|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-21.15:32|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.16:00|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-21.16:00|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  250
+24-12-21.16:00|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.280376
+24-12-21.16:00|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.0567
+24-12-21.16:00|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.03551
+24-12-21.16:00|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       7.07257
+24-12-21.16:00|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+24-12-21.16:16|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.16:16|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-21.16:16|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-21.16:16|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.16:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+24-12-21.16:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  300
+24-12-21.16:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.27709
+24-12-21.16:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06347
+24-12-21.16:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        5.06272
+24-12-21.16:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.82866
+24-12-21.16:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+24-12-21.17:01|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+24-12-21.17:01|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+24-12-21.17:01|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+24-12-21.17:01|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-01-10.16:27|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-01-10.16:27|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  50
+25-01-10.16:27|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss          0.169481
+25-01-10.16:27|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss          1.03563
+25-01-10.16:27|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss       4.82981
+25-01-10.16:27|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss      3.22241
+25-01-10.16:27|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-01-10.16:44|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-01-10.16:44|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+25-01-10.16:44|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+25-01-10.16:44|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-01-10.17:15|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.17:15|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  100
+25-01-10.17:15|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.133323
+25-01-10.17:15|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.03846
+25-01-10.17:15|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.8064
+25-01-10.17:15|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.09505
+25-01-10.17:15|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.17:32|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-01-10.17:32|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+25-01-10.17:32|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+25-01-10.17:32|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-01-10.18:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.18:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  150
+25-01-10.18:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.127355
+25-01-10.18:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.05042
+25-01-10.18:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.85423
+25-01-10.18:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.66787
+25-01-10.18:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.18:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.18:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.07
+25-01-10.18:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.07
+25-01-10.18:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.18:50|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-01-10.18:50|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  200
+25-01-10.18:50|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.12423
+25-01-10.18:50|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.05607
+25-01-10.18:50|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.87655
+25-01-10.18:50|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.9126
+25-01-10.18:50|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-01-10.19:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.19:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.01
+25-01-10.19:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.01
+25-01-10.19:08|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.19:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.19:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  250
+25-01-10.19:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.122103
+25-01-10.19:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.05723
+25-01-10.19:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.87966
+25-01-10.19:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.60385
+25-01-10.19:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.19:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.19:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.07
+25-01-10.19:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.07
+25-01-10.19:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.20:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.20:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  300
+25-01-10.20:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.120687
+25-01-10.20:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.05772
+25-01-10.20:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.88043
+25-01-10.20:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.38058
+25-01-10.20:28|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.20:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.20:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.13
+25-01-10.20:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.13
+25-01-10.20:45|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.21:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-01-10.21:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  350
+25-01-10.21:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.11958
+25-01-10.21:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06054
+25-01-10.21:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.89199
+25-01-10.21:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.44781
+25-01-10.21:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-01-10.21:29|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.21:29|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.12
+25-01-10.21:29|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.12
+25-01-10.21:29|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.21:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.21:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  400
+25-01-10.21:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.118763
+25-01-10.21:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06148
+25-01-10.21:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.89541
+25-01-10.21:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.18131
+25-01-10.21:57|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.22:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.22:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.11
+25-01-10.22:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.11
+25-01-10.22:13|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.22:39|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.22:39|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  450
+25-01-10.22:39|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.118045
+25-01-10.22:39|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06121
+25-01-10.22:39|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.89349
+25-01-10.22:39|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.93609
+25-01-10.22:39|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.22:52|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.22:52|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.12
+25-01-10.22:52|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.12
+25-01-10.22:52|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.23:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.23:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  500
+25-01-10.23:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.117392
+25-01-10.23:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06133
+25-01-10.23:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.89339
+25-01-10.23:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.89852
+25-01-10.23:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-10.23:35|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-10.23:35|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.07
+25-01-10.23:35|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.07
+25-01-10.23:35|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.00:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.00:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  550
+25-01-11.00:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.116881
+25-01-11.00:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06319
+25-01-11.00:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.90124
+25-01-11.00:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.81618
+25-01-11.00:02|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.00:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.00:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.09
+25-01-11.00:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.09
+25-01-11.00:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.00:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.00:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  600
+25-01-11.00:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.116448
+25-01-11.00:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06315
+25-01-11.00:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.90061
+25-01-11.00:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.70606
+25-01-11.00:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.01:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.01:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.17
+25-01-11.01:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.17
+25-01-11.01:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.01:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.01:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  650
+25-01-11.01:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.116064
+25-01-11.01:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.0642
+25-01-11.01:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.90495
+25-01-11.01:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.61796
+25-01-11.01:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.01:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.01:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.21
+25-01-11.01:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.21
+25-01-11.01:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.02:12|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.02:12|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  700
+25-01-11.02:12|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.115686
+25-01-11.02:12|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06479
+25-01-11.02:12|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.90726
+25-01-11.02:12|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.74096
+25-01-11.02:12|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.02:29|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.02:29|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.28
+25-01-11.02:29|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.28
+25-01-11.02:29|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.02:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-01-11.02:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  750
+25-01-11.02:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.11535
+25-01-11.02:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06545
+25-01-11.02:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.90987
+25-01-11.02:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.56808
+25-01-11.02:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-01-11.03:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.03:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.25
+25-01-11.03:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.25
+25-01-11.03:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.03:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.03:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  800
+25-01-11.03:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.114996
+25-01-11.03:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06637
+25-01-11.03:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.91366
+25-01-11.03:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.63539
+25-01-11.03:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.03:53|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.03:53|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.32
+25-01-11.03:53|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.32
+25-01-11.03:53|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.04:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.04:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  850
+25-01-11.04:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.114742
+25-01-11.04:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06706
+25-01-11.04:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.91649
+25-01-11.04:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.49142
+25-01-11.04:19|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.04:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.04:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.28
+25-01-11.04:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.28
+25-01-11.04:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.05:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.05:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  900
+25-01-11.05:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.114498
+25-01-11.05:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06756
+25-01-11.05:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.9185
+25-01-11.05:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.54275
+25-01-11.05:03|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.05:21|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.05:21|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.29
+25-01-11.05:21|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.29
+25-01-11.05:21|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.05:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.05:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  950
+25-01-11.05:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.114226
+25-01-11.05:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06777
+25-01-11.05:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.91919
+25-01-11.05:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       5.57342
+25-01-11.05:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-01-11.06:05|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.06:05|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.29
+25-01-11.06:05|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.29
+25-01-11.06:05|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-01-11.06:31|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-01-11.06:31|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  1000
+25-01-11.06:31|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss            0.114057
+25-01-11.06:31|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss            1.06858
+25-01-11.06:31|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss         4.92268
+25-01-11.06:31|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss        5.56932
+25-01-11.06:31|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  -----------
+25-01-11.06:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ---
+25-01-11.06:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.3
+25-01-11.06:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.3
+25-01-11.06:42|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ---
+25-03-22.10:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-03-22.10:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  50
+25-03-22.10:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss          0.169481
+25-03-22.10:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss          1.03563
+25-03-22.10:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss       4.82981
+25-03-22.10:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss      3.22241
+25-03-22.10:37|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-03-22.10:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-03-22.10:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.01
+25-03-22.10:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.01
+25-03-22.10:54|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-03-22.11:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-03-22.11:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  100
+25-03-22.11:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.133351
+25-03-22.11:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.03848
+25-03-22.11:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.80651
+25-03-22.11:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.09796
+25-03-22.11:23|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-03-22.11:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-03-22.11:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+25-03-22.11:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+25-03-22.11:41|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-03-22.12:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-03-22.12:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  150
+25-03-22.12:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.127337
+25-03-22.12:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.0507
+25-03-22.12:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.85548
+25-03-22.12:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.67265
+25-03-22.12:11|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-03-22.12:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-03-22.12:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.03
+25-03-22.12:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.03
+25-03-22.12:30|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-03-22.12:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-03-22.12:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  200
+25-03-22.12:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.124138
+25-03-22.12:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.05461
+25-03-22.12:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.86989
+25-03-22.12:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.86409
+25-03-22.12:59|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-03-22.13:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-03-22.13:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.04
+25-03-22.13:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.04
+25-03-22.13:18|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-03-22.13:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-03-22.13:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  250
+25-03-22.13:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.122153
+25-03-22.13:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.05878
+25-03-22.13:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.88666
+25-03-22.13:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.65197
+25-03-22.13:48|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-03-22.14:06|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-03-22.14:06|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.06
+25-03-22.14:06|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.06
+25-03-22.14:06|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-04-03.17:56|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-04-03.17:56|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  50
+25-04-03.17:56|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss          0.252341
+25-04-03.17:56|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss          1.04731
+25-04-03.17:56|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss       4.96524
+25-04-03.17:56|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss      3.2274
+25-04-03.17:56|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ---------
+25-04-03.18:17|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-04-03.18:17|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0
+25-04-03.18:17|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0
+25-04-03.18:17|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  -
+25-04-03.18:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-04-03.18:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Trained Epochs  100
+25-04-03.18:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] BC Loss           0.199729
+25-04-03.18:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] QL Loss           1.06242
+25-04-03.18:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Actor Loss        4.98064
+25-04-03.18:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Critic Loss       6.01057
+25-04-03.18:46|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] --------------  ----------
+25-04-03.19:06|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
+25-04-03.19:06|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic Reward    0.03
+25-04-03.19:06|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] Average Episodic N-Reward  0.03
+25-04-03.19:06|[antmaze-large-play-v0|exp_1|diffusion-ql|T-5|lr_decay|ms-offline|k-2|0] -------------------------  ----
