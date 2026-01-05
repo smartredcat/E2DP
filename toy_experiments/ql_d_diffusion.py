@@ -2,6 +2,8 @@ import copy
 import numpy as np
 import torch
 import torch.nn as nn
+from typing import Tuple
+import math
 import torch.nn.functional as F
 from utils.logger import logger
 
@@ -80,7 +82,88 @@ class Critic(nn.Module):
     def q_min(self, state, action):
         q1, q2 = self.forward(state, action)
         return torch.min(q1, q2)
+class VectorizedLinear(nn.Module):
+    def __init__(self, in_features: int, out_features: int, ensemble_size: int):
+        super().__init__()
+        self.in_features = in_features
+        self.out_features = out_features
+        self.ensemble_size = ensemble_size
 
+        self.weight = nn.Parameter(torch.empty(ensemble_size, in_features, out_features))
+        self.bias = nn.Parameter(torch.empty(ensemble_size, 1, out_features))
+
+        self.reset_parameters()
+
+    def reset_parameters(self):
+        for layer in range(self.ensemble_size):
+            nn.init.kaiming_uniform_(self.weight[layer], a=math.sqrt(5))
+
+        fan_in, _ = nn.init._calculate_fan_in_and_fan_out(self.weight[0])
+        bound = 1 / math.sqrt(fan_in) if fan_in > 0 else 0
+        nn.init.uniform_(self.bias, -bound, bound)
+
+    def forward(self, input: torch.Tensor) -> torch.Tensor:
+        assert len(input.shape) == 3, "shape should be [num_models, batch_size, in_features]"
+        return torch.bmm(input, self.weight) + self.bias
+
+    def extra_repr(self) -> str:
+        return f'in_features={self.in_features}, out_features={self.out_features}, ensemble_size={self.ensemble_size}'  
+class EnsembleCritic(nn.Module):
+    def __init__(
+            self,
+            state_dim: int,
+            action_dim: int,
+            hidden_dim: int = 256,
+            num_critics: int = 100,
+            layernorm: bool = False,
+            edac_init: bool = True
+    ):
+        super().__init__()
+        self.ensemble = nn.Sequential(
+            VectorizedLinear(state_dim + action_dim, hidden_dim, num_critics),
+            nn.LayerNorm(hidden_dim) if layernorm else nn.Identity(),
+            nn.Mish(),
+            VectorizedLinear(hidden_dim, hidden_dim, num_critics),
+            nn.LayerNorm(hidden_dim) if layernorm else nn.Identity(),
+            nn.Mish(),
+            VectorizedLinear(hidden_dim, hidden_dim, num_critics),
+            nn.LayerNorm(hidden_dim) if layernorm else nn.Identity(),
+            nn.Mish(),
+            VectorizedLinear(hidden_dim, 1, num_critics)
+        )
+        if edac_init:
+            for layer in self.ensemble[::3]:
+                torch.nn.init.constant_(layer.bias, 0.1)
+
+            torch.nn.init.uniform_(self.ensemble[-1].weight, -3e-3, 3e-3)
+            torch.nn.init.uniform_(self.ensemble[-1].bias, -3e-3, 3e-3)
+
+        self.num_critics = num_critics
+        self.critic_target = None
+
+    def forward(self, state: torch.Tensor, action: torch.Tensor) -> Tuple[torch.Tensor, torch.Tensor]:
+        state_action = torch.cat([state, action], dim=-1)
+        if state_action.dim() != 3:
+            assert state_action.dim() == 2
+            state_action = state_action.unsqueeze(0).repeat_interleave(self.num_critics, dim=0)
+        assert state_action.dim() == 3
+        assert state_action.shape[0] == self.num_critics
+        out = self.ensemble(state_action).squeeze(-1)
+        return out.permute(1, 0)
+
+    def q_min(self, state, action):
+        out = self.forward(state, action)
+        return torch.min(out, dim=1).values
+    def q_max(self, state, action):
+        out = self.forward(state, action)
+        return torch.max(out, dim=1).values
+    def q_lcb(self, state, action, beta):
+        q_values = self.forward(state, action)
+        mean_q = torch.mean(q_values, dim=1)
+        std_q = torch.std(q_values, dim=1)
+        q_lcb = mean_q - beta * std_q
+        return q_lcb
+        
 
 class QL_Diffusion(object):
     def __init__(self,
@@ -110,7 +193,7 @@ class QL_Diffusion(object):
                                beta_schedule=beta_schedule, n_timesteps=n_timesteps,
                                ).to(device)
         self.actor_optimizer = torch.optim.Adam(self.actor.parameters(), lr=lr)
-
+        num_critics=4 ##
         self.step = 0
         self.step_start_ema = step_start_ema
         self.ema = EMA(ema_decay)
@@ -118,9 +201,12 @@ class QL_Diffusion(object):
         self.update_ema_every = update_ema_every
 
         if r_fun is None:
-            self.critic = Critic(state_dim, action_dim, hidden_dim=hidden_dim).to(device)
+#             self.critic = Critic(state_dim, action_dim, hidden_dim=hidden_dim).to(device)
+#             self.critic_target = copy.deepcopy(self.critic)
+#             self.critic_optimizer = torch.optim.Adam(self.critic.parameters(), lr=lr)
+            self.critic = EnsembleCritic(state_dim, action_dim, num_critics=num_critics).to(device)##
             self.critic_target = copy.deepcopy(self.critic)
-            self.critic_optimizer = torch.optim.Adam(self.critic.parameters(), lr=lr)
+            self.critic_optimizer = torch.optim.Adam(self.critic.parameters(), lr=3e-4)
 
         self.state_dim = state_dim
         self.max_action = max_action
@@ -146,9 +232,13 @@ class QL_Diffusion(object):
             state, action, reward = replay_buffer.sample(batch_size)
 
             if self.r_fun is None:
-                current_q1, current_q2 = self.critic(state, action)
-                critic_loss = F.mse_loss(current_q1, reward) + F.mse_loss(current_q2, reward)
-
+#                 current_q1, current_q2 = self.critic(state, action)
+                current_q_values = self.critic(state, action)
+#                 reward = reward.expand(-1, 4)          # [B,1] -> [B,4]
+# # 或
+                reward = reward.repeat(1, 4)
+                critic_loss = F.mse_loss(current_q_values, reward)
+                
                 self.critic_optimizer.zero_grad()
                 critic_loss.backward()
                 self.critic_optimizer.step()
@@ -166,18 +256,22 @@ class QL_Diffusion(object):
                 new_action = self.actor.sample_last_few(state)
 
             if self.r_fun is None:
-                q1_new_action, q2_new_action = self.critic(state, new_action)
-                if np.random.uniform() > 0.5:
-                    lmbda = self.eta / q2_new_action.abs().mean().detach()
-                    q_loss = - lmbda * q1_new_action.mean()
-                else:
-                    lmbda = self.eta / q1_new_action.abs().mean().detach()
-                    q_loss = - lmbda * q2_new_action.mean()
-            else:
-                q_new_action = self.r_fun(new_action)
-                lmbda = self.eta / q_new_action.abs().mean().detach()
-                q_loss = - lmbda * q_new_action.mean()
-
+#                 q1_new_action, q2_new_action = self.critic(state, new_action)
+#                 if np.random.uniform() > 0.5:
+#                     lmbda = self.eta / q2_new_action.abs().mean().detach()
+#                     q_loss = - lmbda * q1_new_action.mean()
+#                 else:
+#                     lmbda = self.eta / q1_new_action.abs().mean().detach()
+#                     q_loss = - lmbda * q2_new_action.mean()
+#             else:
+#                 q_new_action = self.r_fun(new_action)
+#                 lmbda = self.eta / q_new_action.abs().mean().detach()
+#                 q_loss = - lmbda * q_new_action.mean()
+                q_values_new_action_ensembles = self.critic(state, new_action)
+                mu = q_values_new_action_ensembles.mean(dim=1, keepdim=True)
+                std = q_values_new_action_ensembles.std(dim=1, keepdim=True)
+                q_values_new_action = mu - 2.0* std
+            q_loss =-q_values_new_action.mean() / q_values_new_action_ensembles.abs().mean().detach()
             actor_loss = bc_loss + q_loss
             self.actor_optimizer.zero_grad()
             actor_loss.backward()

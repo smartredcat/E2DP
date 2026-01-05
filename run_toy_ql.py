@@ -22,7 +22,7 @@ parser.add_argument("--lr", default=3e-4, type=float)
 parser.add_argument('--hidden_dim', default=128, type=int)
 parser.add_argument("--mode", default='whole_grad', type=str)
 args = parser.parse_args()
-
+time=11
 r_fun_std = 0.25
 device = f"cuda:{args.device}" if torch.cuda.is_available() else "cpu"
 
@@ -75,8 +75,8 @@ discount = 0.99
 tau = 0.005
 model_type = 'MLP'
 
-T = 1002
-beta_schedule = 'linear'
+T = 5
+beta_schedule = 'vp'
 # hidden_dim = 64
 # eta = 10.0
 # lr = 3e-4
@@ -88,9 +88,9 @@ iterations = int(num_data / batch_size)
 img_dir = f'toy_imgs/{args.dir}'
 os.makedirs(img_dir, exist_ok=True)
 
-num_eval = 100
+num_eval = 1000
 
-fig, axs = plt.subplots(1, 5, figsize=(5.5 * 5, 5))
+fig, axs = plt.subplots(1, 6, figsize=(30, 4))
 axis_lim = 1.1
 
 pos = 0.8
@@ -135,76 +135,127 @@ for i in range(1, num_epochs + 1):
 new_state = torch.zeros((num_eval, 2), device=device)
 new_action = agent.actor.sample(new_state)
 new_action = new_action.detach().cpu().numpy()
-axs[1].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3, color='#d62728')
+axs[1].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3,color='#d62728')
 axs[1].set_xlim(-axis_lim, axis_lim)
 axs[1].set_ylim(-axis_lim, axis_lim)
 axs[1].set_xlabel('x', fontsize=20)
 axs[1].set_ylabel('y', fontsize=20)
 axs[1].set_title('TD3+BC', fontsize=25)
 
-# Plot QL-CVAE
-from toy_experiments.ql_cvae import QL_CVAE
 
-agent = QL_CVAE(state_dim=state_dim,
-                action_dim=action_dim,
-                max_action=max_action,
-                device=device,
-                discount=discount,
-                tau=tau,
-                hidden_dim=hidden_dim,
-                lr=lr,
-                r_fun=None)
+# Plot QL-Diffusion
+from toy_experiments.ql_diffusion import QL_Diffusion
 
-for i in range(1, num_epochs + 1):
+agent = QL_Diffusion(state_dim=state_dim,
+                     action_dim=action_dim,
+                     max_action=max_action,
+                     device=device,
+                     discount=discount,
+                     tau=tau,
+                     eta=eta,
+                     beta_schedule=beta_schedule,
+                     n_timesteps=2,
+                     model_type=model_type,
+                     hidden_dim=hidden_dim,
+                     lr=lr,
+                     r_fun=None,
+                     mode=args.mode)
 
-    agent.train(data_sampler, iterations=iterations, batch_size=batch_size)
+
+for i in range(1, num_epochs+1):
+
+    b_loss, q_loss = agent.train(data_sampler, iterations=iterations, batch_size=batch_size)
 
     if i % 100 == 0:
-        print(f'QL-CVAE Epoch: {i}')
+        print(f'QL-Diffusion Epoch: {i} B_loss {b_loss} Q_loss {q_loss}')
 
+# fig, ax = plt.subplots()
 new_state = torch.zeros((num_eval, 2), device=device)
-new_action = agent.vae.sample(new_state)
+new_action = agent.actor.sample(new_state)
 new_action = new_action.detach().cpu().numpy()
-axs[2].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3, color='#d62728')
+axs[2].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3,color='#d62728')#color='#d62728'
 axs[2].set_xlim(-axis_lim, axis_lim)
 axs[2].set_ylim(-axis_lim, axis_lim)
 axs[2].set_xlabel('x', fontsize=20)
 axs[2].set_ylabel('y', fontsize=20)
-axs[2].set_title('BCQ', fontsize=25)
+axs[2].set_title('Diffusion-QL-T=2', fontsize=25)
 
-# Plot QL-MMD
-from toy_experiments.ql_mmd import QL_MMD
+# Plot QL-Diffusion
+from toy_experiments.ql_diffusion import QL_Diffusion
 
-agent = QL_MMD(state_dim=state_dim,
-               action_dim=action_dim,
-               max_action=max_action,
-               device=device,
-               discount=discount,
-               tau=tau,
-               hidden_dim=hidden_dim,
-               lr=lr,
-               r_fun=None)
+agent = QL_Diffusion(state_dim=state_dim,
+                     action_dim=action_dim,
+                     max_action=max_action,
+                     device=device,
+                     discount=discount,
+                     tau=tau,
+                     eta=eta,
+                     beta_schedule=beta_schedule,
+                     n_timesteps=5,
+                     model_type=model_type,
+                     hidden_dim=hidden_dim,
+                     lr=lr,
+                     r_fun=None,
+                     mode=args.mode)
 
-for i in range(1, num_epochs + 1):
 
-    agent.train(data_sampler, iterations=iterations, batch_size=batch_size)
+for i in range(1, num_epochs+1):
+
+    b_loss, q_loss = agent.train(data_sampler, iterations=iterations, batch_size=batch_size)
 
     if i % 100 == 0:
-        print(f'QL-MMD Epoch: {i}')
+        print(f'QL-Diffusion Epoch: {i} B_loss {b_loss} Q_loss {q_loss}')
 
+# fig, ax = plt.subplots()
 new_state = torch.zeros((num_eval, 2), device=device)
 new_action = agent.actor.sample(new_state)
 new_action = new_action.detach().cpu().numpy()
-axs[3].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3, color='#d62728')
+axs[3].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3,color='#d62728')
 axs[3].set_xlim(-axis_lim, axis_lim)
 axs[3].set_ylim(-axis_lim, axis_lim)
 axs[3].set_xlabel('x', fontsize=20)
 axs[3].set_ylabel('y', fontsize=20)
-axs[3].set_title('BEAR-MMD', fontsize=25)
-
+axs[3].set_title('Diffusion-QL-T=5', fontsize=25)
 
 # Plot QL-Diffusion
 from toy_experiments.ql_diffusion import QL_Diffusion
+
+agent = QL_Diffusion(state_dim=state_dim,
+                     action_dim=action_dim,
+                     max_action=max_action,
+                     device=device,
+                     discount=discount,
+                     tau=tau,
+                     eta=eta,
+                     beta_schedule=beta_schedule,
+                     n_timesteps=50,
+                     model_type=model_type,
+                     hidden_dim=hidden_dim,
+                     lr=lr,
+                     r_fun=None,
+                     mode=args.mode)
+
+
+for i in range(1, num_epochs+1):
+
+    b_loss, q_loss = agent.train(data_sampler, iterations=iterations, batch_size=batch_size)
+
+    if i % 100 == 0:
+        print(f'QL-Diffusion Epoch: {i} B_loss {b_loss} Q_loss {q_loss}')
+
+# fig, ax = plt.subplots()
+new_state = torch.zeros((num_eval, 2), device=device)
+new_action = agent.actor.sample(new_state)
+new_action = new_action.detach().cpu().numpy()
+axs[4].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3,color='#d62728')
+axs[4].set_xlim(-axis_lim, axis_lim)
+axs[4].set_ylim(-axis_lim, axis_lim)
+axs[4].set_xlabel('x', fontsize=20)
+axs[4].set_ylabel('y', fontsize=20)
+axs[4].set_title('Diffusion-QL-T=50', fontsize=25)
+
+# Plot QL-Diffusion
+from toy_experiments.ql_d_diffusion import QL_Diffusion
 
 agent = QL_Diffusion(state_dim=state_dim,
                      action_dim=action_dim,
@@ -227,22 +278,25 @@ for i in range(1, num_epochs+1):
     b_loss, q_loss = agent.train(data_sampler, iterations=iterations, batch_size=batch_size)
 
     if i % 100 == 0:
-        print(f'QL-Diffusion Epoch: {i} B_loss {b_loss} Q_loss {q_loss}')
+        print(f'QL-D-Diffusion Epoch: {i} B_loss {b_loss} Q_loss {q_loss}')
 
 # fig, ax = plt.subplots()
 new_state = torch.zeros((num_eval, 2), device=device)
 new_action = agent.actor.sample(new_state)
 new_action = new_action.detach().cpu().numpy()
-axs[4].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3, color='#d62728')
-axs[4].set_xlim(-axis_lim, axis_lim)
-axs[4].set_ylim(-axis_lim, axis_lim)
-axs[4].set_xlabel('x', fontsize=20)
-axs[4].set_ylabel('y', fontsize=20)
-axs[4].set_title('Diffusion-QL', fontsize=25)
+axs[5].scatter(new_action[:, 0], new_action[:, 1], alpha=0.3,color='#d62728')
+axs[5].set_xlim(-axis_lim, axis_lim)
+axs[5].set_ylim(-axis_lim, axis_lim)
+axs[5].set_xlabel('x', fontsize=20)
+axs[5].set_ylabel('y', fontsize=20)
+axs[5].set_title('E2DP', fontsize=25)
 
-file_name = f'ql_all_T{T}_eta{eta}_r_fun{args.r_fun}_lr{lr}_hd{hidden_dim}_mode_{args.mode}'
-file_name += f'_sd{args.seed}.pdf'
+file_name = f'{time}ql_all_T{T}_eta{eta}_r_fun{args.r_fun}_lr{lr}_hd{hidden_dim}_mode_{args.mode}'
 
 fig.tight_layout()
+file_name += f'_sd{args.seed}.png'
+
+fig.tight_layout()
+fig.savefig(os.path.join(img_dir, f'{time}_Ediffusion_{T}_sd{seed}.svg'))
 fig.savefig(os.path.join(img_dir, file_name))
 

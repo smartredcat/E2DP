@@ -25,7 +25,7 @@ For conducting 'offline model selection', run the code below. The best_score wil
 python main.py --env_name walker2d-medium-expert-v2 --device 0 --ms offline --lr_decay --early_stop
 ```
 
-Hyperparameters for Diffusion-QL have been hard coded in `main.py` for easily reproducing our reported results. 
+Hyperparameters for E2DP have been hard coded in `main.py` for easily reproducing our reported results. 
 Definitely, there could exist better hyperparameter settings. Feel free to have your own modifications. 
 
 ## Citation
