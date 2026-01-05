@@ -8,7 +8,7 @@ Abstract: * Offline reinforcement learning (ORL) often relies on datasets collec
 
 ## Experiments
 
-### Requirements
+### Requirements1
 Installations of [PyTorch](https://pytorch.org/), [MuJoCo](https://github.com/deepmind/mujoco), and [D4RL](https://github.com/Farama-Foundation/D4RL) are needed. Please see the ``requirements.txt`` for environment set up details.
 
 ### Running
